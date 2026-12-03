@@ -1,0 +1,17 @@
+/* Zentree — userChrome styles. */
+
+/* M2: hide our child-folders' own label row so the children appear nested
+   directly under the parent tab (which sits immediately above the folder). */
+zen-folder[zentree-folder] > .tab-group-label-container {
+  display: none !important;
+}
+
+/* M3 (collapse via favicon) — wired next:
+tab[zentree-parent] .tab-icon-image {
+  cursor: pointer;
+  transition: transform .15s ease;
+}
+tab[zentree-parent][zentree-collapsed] .tab-icon-image {
+  transform: rotate(90deg);
+}
+*/

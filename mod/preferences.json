@@ -1,0 +1,8 @@
+[
+  {
+    "type": "checkbox",
+    "property": "zentree.autonest.enabled",
+    "label": "Auto-nest tabs opened from another tab as children",
+    "defaultValue": true
+  }
+]

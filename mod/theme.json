@@ -1,0 +1,16 @@
+{
+  "id": "zentree",
+  "name": "Zentree — Tabs as Folders",
+  "description": "Sidebery-style per-tab hierarchy on Zen's native vertical tabs.",
+  "scripts": {
+    "zentree.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "style": { "chrome": "zentree.css" },
+  "preferences": "preferences.json",
+  "author": "zentree",
+  "version": "0.1.0",
+  "tags": ["Zen Browser", "Vertical Tabs", "Tab Tree"],
+  "fork": ["zen"]
+}
